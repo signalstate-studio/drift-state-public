@@ -7,5 +7,7 @@
   ],
   "color": "#E8E8E8",
   "image": "docs/card.png",
-  "sounds": "licensed: DRIFT STATE and upstream GPL-3.0-only synthesis recipes; Adventure Kid Waveforms (AKWF), CC0-1.0; see LICENSING.md and SOUND-PROVENANCE.md"
+  "sounds": "licensed: DRIFT STATE and upstream GPL-3.0-only synthesis recipes; Adventure Kid Waveforms (AKWF), CC0-1.0; see LICENSING.md and SOUND-PROVENANCE.md",
+  "play": "https://signalstate-studio.github.io/drift-state-public/emu/",
+  "cheat": "https://signalstate-studio.github.io/drift-state-public/user-guide.pdf"
 }
