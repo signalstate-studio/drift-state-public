@@ -1,0 +1,5 @@
+const fs=require('fs'),assert=require('assert'),vm=require('vm');
+const src=fs.readFileSync('web/app.js','utf8');
+const body=src.slice(src.indexOf('function setBusy(b)'),src.indexOf('async function midiSysex()'));
+const guard=src.slice(src.indexOf('async function run(getPkg'),src.indexOf('  location.hash = isStock'))+'}';
+const elements={}, ctx={build:{audit_only:true,fwsc:true},busy:false,other:{},stock:{},$:k=>elements[k]??=({}),status:()=>{},called:false};vm.createContext(ctx);vm.runInContext(body+'\n'+guard,ctx);vm.runInContext('setBusy(false)',ctx);for(const k of ['install','installother','resumeother','installstock','resume'])assert.equal(elements[k].disabled,true,k);assert.equal(elements.check.disabled,false);(async()=>{await vm.runInContext('run(()=>{called=true})',ctx);assert(!ctx.called);ctx.build=null;vm.runInContext('setBusy(false)',ctx);await vm.runInContext('run(()=>{called=true})',ctx);assert(!ctx.called);console.log('PASS audit-only and missing metadata block all browser write paths')})().catch(e=>{console.error(e);process.exit(1)});

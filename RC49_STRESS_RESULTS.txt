@@ -1,0 +1,7 @@
+{"scenario":1,"frames":1957888,"peak":0.2269287109375,"rms":0.06336607741145614,"midi_events":2626}
+{"scenario":2,"frames":1957888,"peak":0.2243499755859375,"rms":0.07731041697630442,"midi_events":2626}
+{"scenario":3,"frames":1957888,"peak":0.228729248046875,"rms":0.04275135089047227,"midi_events":2626}
+{"scenario":4,"frames":1957888,"peak":0.226318359375,"rms":0.04645883766869249,"midi_events":2626}
+{"scenario":5,"frames":1957888,"peak":0.2281951904296875,"rms":0.06065789558820464,"midi_events":2626}
+{"scenario":6,"frames":1957888,"peak":0.2271575927734375,"rms":0.0467013488778759,"midi_events":2626}
+PASS six combined stress scenarios

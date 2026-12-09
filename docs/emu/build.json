@@ -1,0 +1,1 @@
+{"id":"rc50-verified-static","wasm":true,"fwsc":false,"log":"RC50 WebAssembly rebuild matched the existing emulator binary byte for byte (301 KiB). Installation remains disabled in this static emulator.","name":"DRIFT STATE","version":"1.0.0-rc50","identity":"FM-1_9222","audit_only":true,"ok":true}

@@ -1,0 +1,11 @@
+{
+  "displayname": "DRIFT STATE",
+  "author": "Signal State Studio",
+  "what": "A six-engine synthesizer with 224 factory presets, immersive effects and generative sequencing. Explore live scale quantization, swing, per-step probability and melodic and rhythmic mutation through a monochrome interface.",
+  "kinds": [
+    "synth"
+  ],
+  "color": "#E8E8E8",
+  "image": "docs/card.png",
+  "sounds": "licensed: DRIFT STATE and upstream GPL-3.0-only synthesis recipes; Adventure Kid Waveforms (AKWF), CC0-1.0; see LICENSING.md and SOUND-PROVENANCE.md"
+}

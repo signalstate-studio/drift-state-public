@@ -1,0 +1,4 @@
+// Run explicitly with the v0.9.6 reference WebAssembly file as argument.
+const fs=require('fs'),assert=require('assert'),crypto=require('crypto');
+if(!process.argv[2]){console.log('SKIP optional reference comparison: supply v0.9.6 firmware.wasm');process.exit(0)}
+(async()=>{let a=fs.readFileSync(process.argv[2]),b=fs.readFileSync('build/web/firmware.wasm');async function run(bytes,p){let {instance}=await WebAssembly.instantiate(bytes,{}),w=instance.exports;w.web_boot();w.web_encoder(6,p);let h=crypto.createHash('sha256');for(let i=0;i<80;i++){if(i===8)w.web_keys(15);if(i===48)w.web_keys(0);w.web_render(1024);for(let ptr of [w.web_out_l(),w.web_out_r()])h.update(Buffer.from(w.memory.buffer,ptr,4096));}return h.digest('hex')}for(let p=0;p<200;p++)assert.equal(await run(a,p),await run(b,p),'patch '+p);console.log('PASS bit-exact stereo comparison for all 200 factory presets (80 blocks each)')})().catch(e=>{console.error(e);process.exit(1)});

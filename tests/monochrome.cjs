@@ -1,0 +1,5 @@
+const fs=require('fs'),assert=require('assert');
+(async()=>{const {instance}=await WebAssembly.instantiate(fs.readFileSync('build/web/firmware.wasm'),{}),w=instance.exports;w.web_boot();const render=(n=4)=>{for(let i=0;i<n;i++)w.web_render(1024)},btn=k=>{w.web_buttons(1<<k);render();w.web_buttons(0);render()},enc=(k,d)=>{w.web_encoder(k,d);render()};
+function check(name){let b=new DataView(w.memory.buffer,w.web_fb(),115200);for(let i=0;i<57600;i++){let c=b.getUint16(i*2,false),r=(c>>11)*255/31,g=((c>>5)&63)*255/63,bl=(c&31)*255/31;assert(Math.max(r,g,bl)-Math.min(r,g,bl)<13,`${name} pixel ${i} not neutral: ${c.toString(16)}`);}if(process.env.FRAME_DIR)fs.writeFileSync(process.env.FRAME_DIR+'/'+name+'.rgb',Buffer.from(new Uint8Array(w.memory.buffer,w.web_fb(),115200)));console.log('PASS monochrome',name)}
+render();check('BOOT');render(110);check('HOME');btn(6);w.web_keys(15);render(12);for(let i=0;i<6;i++){check('ENGINE'+i);enc(1,1)}btn(2);for(let i=0;i<7;i++){render(8);check('FX'+i);btn(3)}for(let k of [4,5,7,8,10,11]){btn(k);render(8);check('PAGE'+k)}
+})().catch(e=>{console.error(e);process.exit(1)});

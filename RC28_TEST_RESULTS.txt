@@ -1,0 +1,366 @@
+RC28 final simulator validation: 55 PASS, 1 optional SKIP, 0 FAIL.
+Native PI32v2 compiler unavailable in this environment; native and physical status NOT TESTED.
+Source MMIO check: PASS.
+=== advanced.cjs ===
+PASS individual carrier attack changes transient 2.9782471284270287 0.011535539990291
+PASS ring modulation audio difference 0.01849668103523406
+PASS sync delay audio difference 0.0307916868260425
+PASS operator envelope persistence and legacy session migration 2540
+PASS held keys ARP, MIDI balance 48,51,65,68,53,56,65,68,53,56,65,68,53,56,65,68,53,56
+PASS tuned DUST follows played octave
+=== blackhole.cjs ===
+mix 0.006306485566917846
+diffusion 0.0021555247387148673
+motion 0.000599166629031047
+width 0.003248800248315995
+stereo 0.006506199904992803
+PASS BLACKHOLE diffusion controls and bounded stereo output
+=== blackhole_memory.cjs ===
+PASS BLACKHOLE session and user slot restore, 2500-byte migration
+=== cinematic.cjs ===
+PASS six animated engines, three animated FX pages, captured 12 actual frames
+=== cloud.cjs ===
+mix 0.016040385158505664
+size 0.027100964434066108
+motion 0.02246280030781963
+width 0.00825831693629511
+stereo 0.01651665786699042
+PASS CLOUD moving-window controls and bounded stereo output
+=== cloud_memory.cjs ===
+PASS CLOUD session and user slot restore, 2460-byte migration, factory nonlinear filters
+=== cross.cjs ===
+PASS cross modulation, four controls, polyphony and session round-trip
+=== decay.cjs ===
+age 0.0021263
+wear 0.0056183
+wow 0.0135803
+flutter 0.0108941
+chorus 0.0116104
+delay 0.0073696
+delay tail 0.0012497027889459016
+room 0.0144706
+room tail 0.0019451747854158478
+PASS: seven effect changes, stereo chorus, tails, bypass, animated FX
+=== deep.cjs ===
+PASS deep audio and session persistence 1 0.028671167734222076
+PASS deep audio and session persistence 4 0.05297346185885266
+PASS deep audio and session persistence 5 0.014117955269668964
+=== deep_library.cjs ===
+201 -30.63 -17.28
+202 -30.64 -15.92
+203 -34.20 -21.23
+204 -37.56 -23.21
+205 -35.10 -21.62
+206 -36.71 -20.36
+207 -32.79 -20.09
+208 -30.22 -15.89
+209 -37.32 -22.69
+210 -41.54 -22.26
+211 -32.22 -20.42
+212 -30.99 -16.40
+213 -37.19 -21.45
+214 -40.37 -18.69
+215 -36.25 -23.00
+216 -32.40 -17.48
+217 -26.72 -15.18
+218 -38.20 -19.14
+219 -39.56 -24.39
+220 -39.23 -23.69
+221 -34.31 -19.28
+222 -33.44 -15.37
+223 -36.13 -20.93
+224 -35.24 -20.54
+PASS 24 deep patches, persistence, browser
+=== dna.cjs ===
+PASS family 0 energy 14.26286
+PASS family 1 energy 27.81299
+PASS family 2 energy 1.57581
+PASS family 3 energy 12.18969
+PASS family 4 energy 0.03043
+PASS family 5 energy 1.79030
+PASS family 6 energy 18.02967
+PASS family 7 energy 0.34023
+PASS forced engine 1 generate and mutate
+PASS forced engine 2 generate and mutate
+PASS forced engine 3 generate and mutate
+PASS forced engine 4 generate and mutate
+PASS forced engine 5 generate and mutate
+PASS forced engine 6 generate and mutate
+PASS DNA patch retained in synth
+=== dual.cjs ===
+B algorithm 0.0257227
+B feedback 0.0153533
+B harmonics 0.0184281
+B operator level 0.0190522
+B tone 0.0132665
+B drift 0.0216281
+A algorithm 0.0259693
+A tone 0.0132293
+B algorithm isolated 0.0000000
+B tone isolated 0.0000000
+A algorithm isolated 0.0000000
+A tone isolated 0.0000000
+PASS: independent FM parameters, tone, drift and endpoint isolation
+=== dust_detail.cjs ===
+PASS twelve DUST controls and session persistence
+=== editor_visual.cjs ===
+PASS 50 editor page neutral framebuffer checks
+=== engines.cjs ===
+PASS distinct four-note oscillator modes 1 9
+PASS distinct four-note oscillator modes 5 6
+PASS COLOR changes new wave 6 0.012641092605552405
+PASS COLOR changes new wave 7 0.0424725377442911
+PASS COLOR changes new wave 8 0.0359635844225148
+PASS six filter responses engine 0
+PASS six filter responses engine 1
+PASS six filter responses engine 2
+PASS six filter responses engine 3
+PASS six filter responses engine 4
+PASS six filter responses engine 5
+PASS new waveform session restore and re-save exact index
+=== expanded.cjs ===
+FM algorithm 1 0.01513
+FM algorithm 2 0.02004
+FM algorithm 3 0.01418
+FM algorithm 4 0.01745
+FM algorithm 5 0.01743
+FM algorithm 6 0.01548
+FM algorithm 7 0.01938
+table bank 0.00236
+table position 0.01048
+fold amount 0.02273
+fold bias 0.01906
+noise type 0.00892
+noise color 0.00665
+PWM 0.01835
+sub oscillator 0.02148
+Fusion B source 4 0.02761
+Fusion B source 5 0.02871
+Fusion B source 6 0.02138
+mod envelope sustain 0.02409
+filter cutoff 0.01519
+PASS: expanded engines, controls, six engine four-key render, idle animation
+=== expression.cjs ===
+PASS pitch bend frequencies 262.705078125 295.0048828125 234.7119140625
+PASS channel isolation
+PASS sustain release
+PASS all sound off
+PASS CC1 filter expression
+PASS channel pressure
+PASS live macro on physical keys
+=== expression_memory.cjs ===
+PASS session expression persistence and old-format migration
+=== extended_stress.cjs ===
+{"scenario":1,"frames":1957888,"peak":0.2269287109375,"rms":0.06336607741145614,"midi_events":2626}
+{"scenario":2,"frames":1957888,"peak":0.2243499755859375,"rms":0.07731041697630442,"midi_events":2626}
+{"scenario":3,"frames":1957888,"peak":0.228729248046875,"rms":0.04275135089047227,"midi_events":2626}
+{"scenario":4,"frames":1957888,"peak":0.226318359375,"rms":0.04645883766869249,"midi_events":2626}
+{"scenario":5,"frames":1957888,"peak":0.2281951904296875,"rms":0.06065789558820464,"midi_events":2626}
+{"scenario":6,"frames":1957888,"peak":0.2271575927734375,"rms":0.0467013488778759,"midi_events":2626}
+PASS six combined stress scenarios
+=== flow.cjs ===
+FLOW notes 48,48,48,48,51,48,50,48,48,48,48,48,51,48,50,48,49,49,49,49,52,49,51,49,48,48,48,48,51,48,50,48,48,48,48,48,51,48,50,48,49,49,49,49
+PASS: capture, empty guard, snapshots, repeats, progression, loop, screen change, balanced MIDI and stop
+=== fm6.cjs ===
+ratio 0.01901
+index 0.02715
+feedback 0.01807
+drift 0.02019
+parallel 0.01485
+pyramid 0.01910
+cluster 0.01378
+operator 0.02384
+normalized first-difference energy, pure vs modulated 0.0006195446885360138 0.594107533633996
+PASS FM6 controls and spectral complexity proxy
+=== fm_detail.cjs ===
+PASS five operator controls, polyphony and session round-trip
+=== fold_detail.cjs ===
+PASS twelve FOLD controls and session persistence
+=== fusion.cjs ===
+PASS: independent A/B source choice, mix endpoints, B FM parameter edit
+=== fusion_economy.cjs ===
+PASS 49 source pairs x FULL/ECO, four voices, cross modulation, voice steal and panic
+=== generator.cjs ===
+mode 0 notes 33 balanced MIDI / audio / Dorian
+mode 1 notes 35 balanced MIDI / audio / Dorian
+mode 2 notes 35 balanced MIDI / audio / Dorian
+mode 3 notes 26 balanced MIDI / audio / Dorian
+mode 4 notes 35 balanced MIDI / audio / Dorian
+PASS: five modes, scale pitch, MIDI note balance, audio, playhead, generate, freeze, mutate
+=== genre.cjs ===
+PASS genre FX vs bypass 0 0.020347
+PASS exact motion and shimmer restore; previous 2264-byte storage migrates
+PASS genre FX vs bypass 1 0.006514
+PASS genre FX vs bypass 2 0.009615
+PASS genre FX vs bypass 3 0.001151
+PASS genre FX vs bypass 4 0.008524
+PASS genre FX vs bypass 5 0.006135
+PASS genre FX vs bypass 6 0.011129
+PASS genre FX vs bypass 7 0.027925
+PASS genre FX vs bypass 8 0.041325
+PASS genre FX vs bypass 9 0.027812
+PASS new genre browser load
+=== harmonic_layer.cjs ===
+PASS four spectral controls, polyphony and session round-trip
+=== infinite.cjs ===
+normal/freeze late RMS 0.011434142718926604 0.03041858673671587
+PASS shimmer difference, freeze tail, reverse output, bounded finite samples
+=== ladder.cjs ===
+PASS distinct ladder / acid response 0 0.024902924000288852 0.013106142426636436
+PASS distinct ladder / acid response 1 0.016785176968894328 0.008991115019543385
+PASS distinct ladder / acid response 2 0.01897011445884628 0.010120776638549283
+PASS distinct ladder / acid response 3 0.025777971764652605 0.013574633812378162
+PASS distinct ladder / acid response 4 0.027370303882860398 0.02385500560202165
+PASS distinct ladder / acid response 5 0.008735469061345633 0.0216026151412075
+PASS high resonance stress and persistent filter type
+=== library.cjs ===
+PASS 224 factory recipes: finite, nonzero-energy signals, distinct PCM fingerprints; min energy 0.12923 max peak 0.10643
+PASS HOME/REC browser, family selection and SEL load
+PASS direct preset wrap
+=== matrix.cjs ===
+PASS matrix destination 0 0.02323196725549286
+PASS matrix destination 1 0.05589237275579867
+PASS matrix destination 2 0.023609923925162087
+PASS matrix destination 3 0.0199680820803825
+PASS matrix destination 4 0.015465360623932917
+PASS matrix destination 5 0.07967469220922932
+PASS matrix destination 6 0.03800887335881774
+PASS matrix destination 7 0.0001953873833822991
+=== memory.cjs ===
+PASS user slots saved and restored; session size 2540
+PASS persistent chain, repeats, MIDI channel and transpose after fresh boot
+PASS corrupt session rejected; safe defaults
+=== modulation.cjs ===
+B env attack 0.0281126
+B env sustain 0.0268683
+A env attack 0.0281708
+A env sustain 0.0269117
+B env isolated 0.0000000
+A env isolated 0.0000000
+LFO2 FM B 0.0288644
+LFO2 pitch B 0.0207522
+LFO2 FM B isolated 0.0000000
+LFO2 pitch B isolated 0.0000000
+soft drive 0.0125068
+PASS: independent modulation envelopes, LFO2, endpoint isolation, soft drive
+=== monochrome.cjs ===
+PASS monochrome BOOT
+PASS monochrome HOME
+PASS monochrome ENGINE0
+PASS monochrome ENGINE1
+PASS monochrome ENGINE2
+PASS monochrome ENGINE3
+PASS monochrome ENGINE4
+PASS monochrome ENGINE5
+PASS monochrome FX0
+PASS monochrome FX1
+PASS monochrome FX2
+PASS monochrome FX3
+PASS monochrome FX4
+PASS monochrome FX5
+PASS monochrome FX6
+PASS monochrome PAGE4
+PASS monochrome PAGE5
+PASS monochrome PAGE7
+PASS monochrome PAGE8
+PASS monochrome PAGE10
+PASS monochrome PAGE11
+=== motion_graphics.cjs ===
+PASS animated FX page 3
+PASS animated FX page 4
+PASS audio-reactive TERRAIN spectrum strip
+=== optimization_compare.cjs ===
+SKIP optional reference comparison: supply v0.9.6 firmware.wasm
+=== palette.cjs ===
+short tail RMS at 1-2, 4-5, 8-9s 0.0000000 0.0000000 0.0000000
+long tail RMS at 1-2, 4-5, 8-9s 0.0175370 0.0118137 0.0075383
+dry tail RMS at 1-2, 4-5, 8-9s 0.0000000 0.0000000 0.0000000
+PASS ABYSS long decay vs short and dry, stereo tail at 8s
+Palette spectral proxy and RMS [[18,0.021471741853020348,0.006275182090992009],[19,0.004067064465965189,0.018460067485832114],[20,0.010692943436131521,0.008778888188830016],[21,0.20378765217628025,0.01662638933814015],[31,0.0001597904053354195,0.02753413754035585],[32,0.00040574685721162586,0.011804235139151263],[33,0.191437727701857,0.013867015912770836],[34,0.0018321904836083155,0.007778853991632794],[43,0.0007290433674160537,0.014554821041245936],[44,0.005469300900259432,0.007432787159524949],[45,0.01807283161853629,0.01160919002791665],[46,0.013003882893584173,0.011918135383477687],[54,0.006806436272831169,0.03207035319623433],[55,0.0539269091953477,0.04710740690454653],[56,0.017804902819281584,0.01882794280248159],[64,0.00712583045727833,0.0053928863518832105],[65,0.05195007346630792,0.004336076619134814],[66,0.17289493197710212,0.0055531951131271694],[73,0.0007260696278512958,0.006314407707833087],[74,0.03470654432916607,0.008747557422752796],[75,0.01906043707220409,0.014389759469871852],[82,0.0019975636992221393,0.007347021316337181],[83,0.014811778150070709,0.014136126457069909],[84,2.751317567540485,0.008791208544600705],[93,0.0016937173778777226,0.0075385299010367335],[94,0.5556983651912978,0.013295867335342266],[100,0.024112212509251052,0.014165292763026176],[101,0.006782376640264245,0.009398368451150144],[102,0.0012706481053263922,0.021183437688574384],[103,0.00770731527307316,0.01350160696845351]]
+PASS palette has widely differing normalized first-difference energies
+=== pulse_detail.cjs ===
+PASS eight PULSE controls and session persistence
+=== rc13_levels.cjs ===
+PASS RC13 measured level report: 9 improved, 215 unchanged, headroom preserved
+=== rc15_guard.cjs ===
+PASS audit-only and missing metadata block all browser write paths
+=== rc21_performance.cjs ===
+PASS exact sine lookup for all 65536 high-phase values
+PASS dry sustained voices 1 0.0334625244140625
+PASS dry sustained voices 2 0.05877685546875
+PASS dry sustained voices 3 0.07952880859375
+PASS dry sustained voices 4 0.1024932861328125
+PASS stable parameter region on all 50 editors after knob edits
+PASS all eight FX stages and 4 sustained voices >11.6s 0.2241973876953125 pre-headroom overload samples 91940 minimum gain 0.3876953125
+PASS fully bypassed heavy DSP stops with all controls still enabled
+PASS reenable effects after bypass
+PASS diagnostic navigation, reset and graphics off/on
+=== rc22_boot.cjs ===
+PASS animated splash leaves branding pixels unchanged throughout 100 blocks
+=== rc28_workflow.cjs ===
+PASS direct physical/MIDI note entry, rest, velocity, looping and balanced MIDI; empty REC preserves pattern
+PASS step pitch and velocity editing, save/restore across reboot
+PASS 32-step record capacity and auto-disarm
+PASS global +10 preset jump, stable ID 011
+PASS HOME cutoff audio response 0 0.85295 25.32287
+PASS HOME cutoff audio response 1 0.30930 9.31347
+PASS HOME cutoff audio response 2 0.49843 15.03695
+PASS HOME cutoff audio response 3 0.90865 27.11629
+PASS HOME cutoff audio response 4 0.41364 31.73094
+PASS HOME cutoff audio response 5 0.08095 7.62990
+PASS dedicated FILTER parameter edits and persistence
+=== rc_expression.cjs ===
+PASS new macro 4 0.02526930306412431
+PASS new macro 5 0.07180609476488946
+PASS new macro 6 0.0382537797639849
+=== refinement.cjs ===
+PASS extreme FX stress patch 120 peak 0.20383
+PASS extreme FX stress patch 128 peak 0.22147
+PASS extreme FX stress patch 152 peak 0.18680
+PASS extreme FX stress patch 184 peak 0.21503
+PASS extreme FX stress patch 199 peak 0.21030
+=== signal.cjs ===
+PASS channel 5, +12 transpose, balanced notes
+PASS channel change during playback
+PASS local-only routing
+PASS external USB clock, start/stop, no clock echo
+PASS input filter and release after channel change
+PASS MIDI-only generator, local silence
+=== signature.cjs ===
+PASS velocity affects FM spectral proxy beyond level 0.031691 0.637360
+PASS octave +/-12 and live MIDI release CONSTELLATION
+PASS octave +/-12 and live MIDI release FLOW
+PASS animated boot / timeout / input dismissal
+PASS artist category navigation
+=== smoke.cjs ===
+PASS: idle animation, three engines, navigation, MIDI notes, FM index changes audio
+=== sonic_motion.cjs ===
+PASS room stereo and tail 2.912864901125431 0.14629215793684125
+PASS PULSE and TERRAIN four notes, bounded audio, moving graphics; idle constellation motion
+=== spectral.cjs ===
+PASS 128 banks with distinct PCM, finite nonzero signal, endpoint morph across nine banks
+=== spectral_hd.cjs ===
+PASS 35 sources, seven harmonic-limited levels, 124 distinct five-anchor banks and unique middle interpolation pairs
+=== spectral_motion.cjs ===
+warp 0.028011461905760433
+unison 0.013086336103039727
+scan 0.03584360725405567
+random 0.01423414642957623
+sync 0.028975205880525982
+soft 0.048382909693088574
+Fusion 0 warp 0.038106393484689076
+Fusion 1 warp 0.03812057544335222
+PASS six TERRAIN controls, four-note bounded audio, independent Fusion source pages
+=== techno.cjs ===
+PASS filter envelope polyphony engine 0 0.004413321306567064
+PASS filter envelope polyphony engine 1 0.0038851445836845053
+PASS filter envelope polyphony engine 2 0.004099792442527693
+PASS filter envelope polyphony engine 3 0.004606348542901839
+PASS filter envelope polyphony engine 4 0.011727456508771925
+PASS filter envelope polyphony engine 5 0.006047513518699906
+PASS positive and negative pitch sweeps 0.01711340003171163 0.0143990050975476
+PASS extended session stored 2540
+=== terrain_detail.cjs ===
+PASS eight TERRAIN controls and session persistence
+=== voice_allocation.cjs ===
+PASS oldest-held stealing, release and pedal priority, stale note-off, 100 retriggers, four voice ceiling and panic

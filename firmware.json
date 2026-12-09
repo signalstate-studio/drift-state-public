@@ -1,0 +1,12 @@
+{
+  "name": "DRIFT STATE",
+  "version": "1.0.0-rc50",
+  "identity": "FM-1_9222",
+  "options": {
+    "usb_audio": true,
+    "trs_midi": true,
+    "midi_clock": true,
+    "bluetooth": true
+  },
+  "audit_only": true
+}
