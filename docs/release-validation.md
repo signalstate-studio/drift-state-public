@@ -40,3 +40,7 @@ Maintainer reports successful transition from DRIFT STATE RC50 to FMINI 1 direct
 ## Return from FMINI 1 — 2026-12-08
 
 Maintainer reports successful RC50 reinstallation from FMINI 1 using M-Flasher. Cross-firmware installation and exit demonstrated on original flash revision. RC50 web installation, extended-identity interrupted-update recovery, sustained audio, storage and MIDI checks remain separate validation items.
+
+## Public preview readiness — 2026-12-09
+
+Maintainer reports that RC50 performed well during personal use and promotional audio/video recording; no significant issues were reported in those sessions. This is not a formal sustained stress test. External MIDI and persistent storage verification remain outstanding. Maintainer confirms no personally imported presets, samples or waveforms; this does not independently establish rights to every inherited component. Clean-history public candidate rebuilt with native audit and package-test PASS, identical reported SHA-256 ac8e102b21ab66487863230f54a09acf81b9c4315c7d3de487d0078816e2e984. Distribute as a prerelease with limitations disclosed and invite bug reports.
